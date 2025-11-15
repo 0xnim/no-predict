@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "nopredict",
+  "version": "1.0.0",
+  "name": "No Predict",
+  "description": "A mod that prevents prediction-related issues in Minecraft.",
+  "authors": ["Nim"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/nopredict/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "xyz.nim.nopredict.client.NoPredictClient"
+    ],
+    "main": [
+      "xyz.nim.nopredict.NoPredict"
+    ]
+  },
+  "mixins": [
+    "nopredict.mixins.json",
+    {
+      "config": "nopredict.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
